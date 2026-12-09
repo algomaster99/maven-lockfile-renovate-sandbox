@@ -8,7 +8,7 @@
     "version": "1",
     "relativePath": "pom.xml",
     "checksumAlgorithm": "SHA-256",
-    "checksum": "fdd3cdca19db617b5cb2f23ef82b3470d13c0deb4d6fbeee6c148e93b74c90a3",
+    "checksum": "2c1fc17c3471036f5f86081c78e8c9119f65f8a1dbce2462e41d1aa16038f798",
     "parent": {
       "groupId": "org.sonatype.oss",
       "artifactId": "oss-parent",
