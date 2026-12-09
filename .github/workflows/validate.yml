@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: chains-project/maven-lockfile@96a3f6ff4a42f2a84173afab64803112714c6fe7 # v5.19.0
+      - uses: chains-project/maven-lockfile@7ae3711f7cd98cf205eb91197a961a8dae067d8f # v5.19.2
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           commit-lockfile: false

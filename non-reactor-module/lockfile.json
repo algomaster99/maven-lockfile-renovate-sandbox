@@ -8,7 +8,7 @@
     "version": "1",
     "relativePath": "pom.xml",
     "checksumAlgorithm": "SHA-256",
-    "checksum": "f8f9180f635b284ebf0e4b1b3a56ec219008f6151aa00787de6df284d2fe3b33"
+    "checksum": "227cb1b56fe6aa0c48f4fad29c5e88fa3ad799d07f8c2baaafa9eaec4d1e0d56"
   },
   "lockFileVersion": 1,
   "dependencies": [
@@ -79,8 +79,8 @@
       "allowEnvironmentalValidationFailure": false,
       "includeEnvironment": true,
       "reduced": false,
-      "mavenLockfileVersion": "5.19.0",
-      "mavenLockfileChecksum": "d94ac829c1df215e9285c9954d34b987fbba63b678cc3696be82277c1d9c9729",
+      "mavenLockfileVersion": "5.19.2",
+      "mavenLockfileChecksum": "b2b099e2f5b39c4cf50ddd63dae22d1fcf501481fb07cbb78527c0af5cfd090d",
       "checksumMode": "remote",
       "checksumAlgorithm": "SHA-256",
       "includeBoms": true,
