@@ -8,32 +8,58 @@
     "version": "1",
     "relativePath": "pom.xml",
     "checksumAlgorithm": "SHA-256",
-    "checksum": "1b9d71dcfe56e7383097958fa4adf1024079d95a423419715de75091c5fc46c3"
+    "checksum": "f8f9180f635b284ebf0e4b1b3a56ec219008f6151aa00787de6df284d2fe3b33"
   },
   "lockFileVersion": 1,
   "dependencies": [
     {
       "groupId": "com.google.code.gson",
       "artifactId": "gson",
-      "version": "2.10",
+      "version": "2.15.0",
       "checksumAlgorithm": "SHA-256",
-      "checksum": "0cdd163ce3598a20fc04eee71b140b24f6f2a3b35f0a499dbbdd9852e83fbfaf",
+      "checksum": "96d3dd843dc2911de01cdabcd50064cb9e860353102a0a78c96fd833d396fc7d",
       "scope": "compile",
-      "resolved": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10/gson-2.10.jar",
+      "resolved": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar",
       "repositoryId": "central",
       "parentPom": {
         "groupId": "com.google.code.gson",
         "artifactId": "gson-parent",
-        "version": "2.10",
-        "resolved": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.10/gson-parent-2.10.pom",
+        "version": "2.15.0",
+        "resolved": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.15.0/gson-parent-2.15.0.pom",
         "repositoryId": "central",
         "checksumAlgorithm": "SHA-256",
-        "checksum": "fb53ac0b06c19116ca61ac344b4dfe8a7c29cc4f81b353ce889493a5039004fb"
+        "checksum": "337664b30ade9b66e373b6efca1aba7421c1f8ff63643b8aa8b6d05d8efe8e8b"
       },
-      "selectedVersion": "2.10",
+      "selectedVersion": "2.15.0",
       "included": true,
-      "id": "com.google.code.gson:gson:2.10",
-      "children": [],
+      "id": "com.google.code.gson:gson:2.15.0",
+      "children": [
+        {
+          "groupId": "com.google.errorprone",
+          "artifactId": "error_prone_annotations",
+          "version": "2.50.0",
+          "checksumAlgorithm": "SHA-256",
+          "checksum": "4667724877f1d37a689202da191e23efa7657c62eef93ccdac406eccfe5cdd0a",
+          "scope": "compile",
+          "resolved": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar",
+          "repositoryId": "central",
+          "parentPom": {
+            "groupId": "com.google.errorprone",
+            "artifactId": "error_prone_parent",
+            "version": "2.50.0",
+            "resolved": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.50.0/error_prone_parent-2.50.0.pom",
+            "repositoryId": "central",
+            "checksumAlgorithm": "SHA-256",
+            "checksum": "abf45a019db125b50ff55134ec2af94ae3519761038adf0a60b9bd7b4b8b6254"
+          },
+          "selectedVersion": "2.50.0",
+          "included": true,
+          "id": "com.google.errorprone:error_prone_annotations:2.50.0",
+          "parent": "com.google.code.gson:gson:2.15.0",
+          "children": [],
+          "boms": []
+        }
+      ],
       "boms": []
     }
   ],
