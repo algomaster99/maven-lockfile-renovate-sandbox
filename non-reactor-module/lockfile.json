@@ -1,0 +1,70 @@
+{
+  "artifactId": "non-reactor-module",
+  "groupId": "com.example",
+  "version": "1",
+  "pom": {
+    "groupId": "com.example",
+    "artifactId": "non-reactor-module",
+    "version": "1",
+    "relativePath": "pom.xml",
+    "checksumAlgorithm": "SHA-256",
+    "checksum": "1b9d71dcfe56e7383097958fa4adf1024079d95a423419715de75091c5fc46c3"
+  },
+  "lockFileVersion": 1,
+  "dependencies": [
+    {
+      "groupId": "com.google.code.gson",
+      "artifactId": "gson",
+      "version": "2.10",
+      "checksumAlgorithm": "SHA-256",
+      "checksum": "0cdd163ce3598a20fc04eee71b140b24f6f2a3b35f0a499dbbdd9852e83fbfaf",
+      "scope": "compile",
+      "resolved": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10/gson-2.10.jar",
+      "repositoryId": "central",
+      "parentPom": {
+        "groupId": "com.google.code.gson",
+        "artifactId": "gson-parent",
+        "version": "2.10",
+        "resolved": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.10/gson-parent-2.10.pom",
+        "repositoryId": "central",
+        "checksumAlgorithm": "SHA-256",
+        "checksum": "fb53ac0b06c19116ca61ac344b4dfe8a7c29cc4f81b353ce889493a5039004fb"
+      },
+      "selectedVersion": "2.10",
+      "included": true,
+      "id": "com.google.code.gson:gson:2.10",
+      "children": [],
+      "boms": []
+    }
+  ],
+  "mavenPlugins": [],
+  "mavenExtensions": [],
+  "metaData": {
+    "environment": {
+      "osName": "Linux",
+      "mavenVersion": "3.9.14",
+      "javaVersion": "25.0.2"
+    },
+    "config": {
+      "includeMavenPlugins": false,
+      "allowValidationFailure": false,
+      "allowPomValidationFailure": false,
+      "allowMavenPluginValidationFailure": false,
+      "allowEnvironmentalValidationFailure": false,
+      "includeEnvironment": true,
+      "reduced": false,
+      "mavenLockfileVersion": "5.19.0",
+      "mavenLockfileChecksum": "d94ac829c1df215e9285c9954d34b987fbba63b678cc3696be82277c1d9c9729",
+      "checksumMode": "remote",
+      "checksumAlgorithm": "SHA-256",
+      "includeBoms": true,
+      "allowBomValidationFailure": false,
+      "includeParentPom": true,
+      "allowParentPomValidationFailure": false,
+      "includeMavenExtensions": true,
+      "allowMavenExtensionsValidationFailure": false,
+      "hermetic": false
+    }
+  },
+  "boms": []
+}

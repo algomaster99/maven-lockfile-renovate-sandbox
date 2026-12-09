@@ -1,0 +1,26 @@
+<project>
+  <modelVersion>4.0.0</modelVersion>
+
+  <!-- Standalone project: no parent, and NOT listed in the root pom's <modules>. -->
+  <groupId>com.example</groupId>
+  <artifactId>non-reactor-module</artifactId>
+  <version>1</version>
+
+  <dependencies>
+    <dependency>
+      <groupId>com.google.code.gson</groupId>
+      <artifactId>gson</artifactId>
+      <version>2.10</version>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>io.github.chains-project</groupId>
+        <artifactId>maven-lockfile</artifactId>
+        <version>5.19.0</version>
+      </plugin>
+    </plugins>
+  </build>
+</project>
