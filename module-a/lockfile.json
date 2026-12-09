@@ -8,7 +8,7 @@
     "version": "1",
     "relativePath": "pom.xml",
     "checksumAlgorithm": "SHA-256",
-    "checksum": "d1ef481dbb205abbcf7804d2585159e668907a194cbdfdff423e4b72c92b2991",
+    "checksum": "e4196c9ce8542d90fe4d4890d879132c20e073c6d1a7f281c5c7f3e45e6f960c",
     "parent": {
       "groupId": "com.example",
       "artifactId": "sandbox",
@@ -87,44 +87,44 @@
     {
       "groupId": "commons-io",
       "artifactId": "commons-io",
-      "version": "2.15.1",
+      "version": "2.22.0",
       "checksumAlgorithm": "SHA-256",
-      "checksum": "a58af12ee1b68cfd2ebb0c27caef164f084381a00ec81a48cc275fd7ea54e154",
+      "checksum": "2b9a7b1f726fb86216dbd2c8321eabe0221dbd5b1be81c18e1cb53811b104758",
       "scope": "compile",
-      "resolved": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar",
+      "resolved": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.22.0/commons-io-2.22.0.jar",
       "repositoryId": "central",
       "parentPom": {
         "groupId": "org.apache.commons",
         "artifactId": "commons-parent",
-        "version": "65",
-        "resolved": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/65/commons-parent-65.pom",
+        "version": "98",
+        "resolved": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/98/commons-parent-98.pom",
         "repositoryId": "central",
         "checksumAlgorithm": "SHA-256",
-        "checksum": "6cf3495fc2e6ac913a2b7f2e03fb5908fb3f229fb06d3358dc45678d5af3e36e",
+        "checksum": "d40318527f56033e0ff0789971cc38c856aa99a685eea11270814e7f1eda9fba",
         "parent": {
           "groupId": "org.apache",
           "artifactId": "apache",
-          "version": "31",
-          "resolved": "https://repo.maven.apache.org/maven2/org/apache/apache/31/apache-31.pom",
+          "version": "37",
+          "resolved": "https://repo.maven.apache.org/maven2/org/apache/apache/37/apache-37.pom",
           "repositoryId": "central",
           "checksumAlgorithm": "SHA-256",
-          "checksum": "555d0c9eaa69c042aff924927b9381e8f8174136d355eead445224452e6291cc"
+          "checksum": "524ec4787aff73af6b3a9fafa154c7f1881b648299b663fdbfcadda1286f2353"
         },
         "boms": [
           {
             "groupId": "org.junit",
             "artifactId": "junit-bom",
-            "version": "5.10.1",
-            "resolved": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.1/junit-bom-5.10.1.pom",
+            "version": "5.14.2",
+            "resolved": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.2/junit-bom-5.14.2.pom",
             "repositoryId": "central",
             "checksumAlgorithm": "SHA-256",
-            "checksum": "21c4b0286f4b20069577ff4b20978a85c100ac8a46b6f1c8672fbaab337bc3f2"
+            "checksum": "ed2dcc7855bd460bccc93a1bf0c962e63b566ff7d8f1ded0f1f2593ba8183aaf"
           }
         ]
       },
-      "selectedVersion": "2.15.1",
+      "selectedVersion": "2.22.0",
       "included": true,
-      "id": "commons-io:commons-io:2.15.1",
+      "id": "commons-io:commons-io:2.22.0",
       "children": [],
       "boms": []
     },
