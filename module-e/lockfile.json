@@ -8,7 +8,7 @@
     "version": "1",
     "relativePath": "pom.xml",
     "checksumAlgorithm": "SHA-256",
-    "checksum": "b10af70d9269330671237cb3051e25bf7f7e133ec2c6d1bcd5e5566d4b25a14f",
+    "checksum": "17cfa0d3af13580e95fb83d46d10dd0aa25b028338f4006cc56308dea4c576fa",
     "parent": {
       "groupId": "com.example",
       "artifactId": "sandbox",
@@ -43,15 +43,15 @@
     {
       "groupId": "com.example.private",
       "artifactId": "private-lib",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "checksumAlgorithm": "SHA-256",
       "checksum": "0d3d7fecb5c9d5f1b0c77a565b809d96ad26254d244fafdf6712dd80f9db327f",
       "scope": "compile",
-      "resolved": "https://maven.pkg.github.com/algomaster99/maven-lockfile-renovate-sandbox/com/example/private/private-lib/1.0.0/private-lib-1.0.0.jar",
+      "resolved": "https://maven.pkg.github.com/algomaster99/maven-lockfile-renovate-sandbox/com/example/private/private-lib/1.1.0/private-lib-1.1.0.jar",
       "repositoryId": "github",
-      "selectedVersion": "1.0.0",
+      "selectedVersion": "1.1.0",
       "included": true,
-      "id": "com.example.private:private-lib:1.0.0",
+      "id": "com.example.private:private-lib:1.1.0",
       "children": [],
       "boms": []
     }
