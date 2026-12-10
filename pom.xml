@@ -17,6 +17,26 @@
     <module>module-b</module>
   </modules>
 
+  <profiles>
+    <!-- Off unless requested with -Pextra: Renovate and CI run without it. -->
+    <profile>
+      <id>extra</id>
+      <modules>
+        <module>module-c</module>
+      </modules>
+    </profile>
+    <!-- On whenever no profile is named with -P. -->
+    <profile>
+      <id>default-d</id>
+      <activation>
+        <activeByDefault>true</activeByDefault>
+      </activation>
+      <modules>
+        <module>module-d</module>
+      </modules>
+    </profile>
+  </profiles>
+
   <properties>
     <commons-lang3.version>3.22.0</commons-lang3.version>
   </properties>
