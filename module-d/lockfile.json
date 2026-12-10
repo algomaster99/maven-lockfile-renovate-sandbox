@@ -8,7 +8,7 @@
     "version": "1",
     "relativePath": "pom.xml",
     "checksumAlgorithm": "SHA-256",
-    "checksum": "385bf89b36d605126377c3116f71dd7f051dd490dc049a378cdab226fe624c95",
+    "checksum": "f3cf4289531d8360eb005016b2868192378b7bb7a049b669d1831facdbd4a7a7",
     "parent": {
       "groupId": "com.example",
       "artifactId": "sandbox",
@@ -43,33 +43,33 @@
     {
       "groupId": "org.slf4j",
       "artifactId": "slf4j-api",
-      "version": "2.0.9",
+      "version": "2.0.20",
       "checksumAlgorithm": "SHA-256",
-      "checksum": "0818930dc8d7debb403204611691da58e49d42c50b6ffcfdce02dadb7c3c2b6c",
+      "checksum": "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439",
       "scope": "compile",
-      "resolved": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar",
+      "resolved": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar",
       "repositoryId": "central",
       "parentPom": {
         "groupId": "org.slf4j",
         "artifactId": "slf4j-parent",
-        "version": "2.0.9",
-        "resolved": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-parent/2.0.9/slf4j-parent-2.0.9.pom",
+        "version": "2.0.20",
+        "resolved": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-parent/2.0.20/slf4j-parent-2.0.20.pom",
         "repositoryId": "central",
         "checksumAlgorithm": "SHA-256",
-        "checksum": "c307f0424141f1c500ae5cf0d3868e4866cb219ed5e399b66c5a07c61ea21fd5",
+        "checksum": "d931cf99cfd3554d322809df03c43ef897082cd480d6ff91b44d8f067ca324c8",
         "parent": {
           "groupId": "org.slf4j",
           "artifactId": "slf4j-bom",
-          "version": "2.0.9",
-          "resolved": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-bom/2.0.9/slf4j-bom-2.0.9.pom",
+          "version": "2.0.20",
+          "resolved": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-bom/2.0.20/slf4j-bom-2.0.20.pom",
           "repositoryId": "central",
           "checksumAlgorithm": "SHA-256",
-          "checksum": "eaef4584807d812c6a0b6cf839d5e47f50c754327719b9ce081e271d15da6243"
+          "checksum": "351a3d34f0886942268efcf291708c48dfadce7f2643837efdb4a6954d4e6c62"
         }
       },
-      "selectedVersion": "2.0.9",
+      "selectedVersion": "2.0.20",
       "included": true,
-      "id": "org.slf4j:slf4j-api:2.0.9",
+      "id": "org.slf4j:slf4j-api:2.0.20",
       "children": [],
       "boms": []
     }
