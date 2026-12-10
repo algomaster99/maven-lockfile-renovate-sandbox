@@ -15,7 +15,7 @@
       "version": "1",
       "relativePath": "../pom.xml",
       "checksumAlgorithm": "SHA-256",
-      "checksum": "fd842dc1ece0590bfb802ed54e718dfc83faecea248f33f005d5cd453d293658",
+      "checksum": "dc197577989f164d3283040f7776354ef2edea2321a5891e726e49000b31ce45",
       "parent": {
         "groupId": "org.sonatype.oss",
         "artifactId": "oss-parent",
