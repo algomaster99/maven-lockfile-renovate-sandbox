@@ -3,6 +3,10 @@ on: pull_request
 jobs:
   validate:
     runs-on: ubuntu-latest
+    # The settings.xml that setup-java writes for server id `github` reads the
+    # GitHub Packages password from this variable (module-e's private-lib).
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: chains-project/maven-lockfile@7ae3711f7cd98cf205eb91197a961a8dae067d8f # v5.19.2
